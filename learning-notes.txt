@@ -3,3 +3,7 @@ VOXNIVA - Git Practice
 Feature: Git workflow practice
 Status: In Progress
 Branch: feature/git-practice
+
+Next:
+- Pull requests
+- Merge conflicts
