@@ -8,4 +8,4 @@ Next:
 - Pull requests
 - Merge conflicts
 
-Welcome Message: Welcome to VOXNIVA!
+Welcome Message: Connect with professionals on VOXNIVA!
