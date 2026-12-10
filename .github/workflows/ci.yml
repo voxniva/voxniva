@@ -1,0 +1,24 @@
+
+name: VOXNIVA CI
+
+on:
+  pull_request:
+    branches:
+      - develop
+
+  push:
+    branches:
+      - develop
+      - 'feature/**'
+
+jobs:
+  basic-check:
+    name: Basic CI Check
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify repository
+        run: echo "VOXNIVA CI pipeline is working!"
